@@ -1,0 +1,49 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 2048 2048"
+     width="2048" height="2048">
+
+  <defs>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2863EF"/>
+      <stop offset="100%" stop-color="#2860E8"/>
+    </linearGradient>
+    <linearGradient id="navy" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#141D32"/>
+      <stop offset="100%" stop-color="#111A2C"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Blue H -->
+  <path fill="url(#blue)" d="
+    M1395,534 L1394,940 L1392,942
+    L1156,942 L1148,950 L1072,1076
+    L1057,1104 L1393,1105 L1394,1513
+    L1563,1513 L1563,536 L1562,534 Z"/>
+
+  <!-- Upper part of Y -->
+  <path fill="url(#navy)" d="
+    M1345,535 L1159,534 L1115,607
+    L1053,714 L1051,720 L1140,721
+    L1151,698 L1161,684 L1180,668
+    L1200,659 L1215,656 L1232,656
+    L1251,660 L1266,666 Z"/>
+
+  <!-- Main Y -->
+  <path fill="url(#navy)" d="
+    M486,534 L488,540 L831,1107
+    L831,1513 L1000,1513 L1001,1105
+    L1174,820 L1176,813 L1155,793
+    L1140,762 L1026,763 L921,943
+    L915,950 L677,540 L672,534 Z"/>
+
+  <!-- Blue dot -->
+  <path fill="url(#blue)" d="
+    M1219,695 L1199,702 L1187,713
+    L1178,732 L1178,752 L1183,765
+    L1196,780 L1210,787 L1229,789
+    L1248,783 L1263,770 L1271,752
+    L1272,739 L1266,719 L1253,704
+    L1236,696 Z"/>
+
+</svg>
